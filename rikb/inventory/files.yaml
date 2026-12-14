@@ -1,0 +1,16 @@
+revision: a2f9bf111636058838235182340ebd73043e09e3
+total: 20
+root_landmarks:
+  - README.md
+  - pyproject.toml
+file_groups:
+  - extension: .py
+    count: 4
+    kind: Python
+  - extension: .md
+    count: 3
+    kind: Markdown
+  - extension: .png
+    count: 2
+    kind: PNG
+reproduce: git ls-tree -r --name-only <revision>

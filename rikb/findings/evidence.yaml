@@ -1,0 +1,14 @@
+evidence:
+  - id: EVID-001
+    source_kind: git_tree
+    revision: a2f9bf111636058838235182340ebd73043e09e3
+    observed_at: "2026-12-14T02:50:57+00:00"
+    observation: 20 tracked paths outside RIKB and host skill directories.
+  - id: EVID-002
+    source_file: README.md
+    revision: a2f9bf111636058838235182340ebd73043e09e3
+    observation: The reviewed revision includes README.md at the root.
+  - id: EVID-003
+    source_file: pyproject.toml
+    revision: a2f9bf111636058838235182340ebd73043e09e3
+    observation: The reviewed revision includes pyproject.toml at the root.
